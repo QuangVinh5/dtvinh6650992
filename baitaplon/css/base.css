@@ -1,0 +1,99 @@
+/* RESET & BIẾN MÀU CHỦ ĐẠO */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Arial', sans-serif; 
+}
+
+:root { 
+    --primary-color: #2b5c3a; 
+    --secondary-color: #4a9e5c;
+    --text-color: #333; 
+    --border-color: #e1e1e1;
+    --bg-light: #f8f9fa;
+}
+
+body { 
+    color: var(--text-color); 
+    background-color: #fff; 
+    line-height: 1.6;
+    min-width: 1200px;
+    overflow-x: auto;
+}
+
+a { 
+    text-decoration: none; 
+    color: inherit; 
+    transition: 0.2s; 
+}
+
+a:hover { 
+    color: var(--primary-color); 
+}
+
+ul { 
+    list-style: none; 
+}
+
+.container { 
+    width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 15px; 
+}
+
+/* NÚT BẤM DÙNG CHUNG */
+.btn { 
+    display: inline-block; 
+    padding: 12px 25px; 
+    background: var(--primary-color); 
+    color: #fff; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 4px; 
+    font-size: 15px; 
+    font-weight: bold; 
+    text-align: center;
+}
+
+.btn:hover { 
+    background: var(--secondary-color); 
+    color: #fff; 
+}
+
+.btn-primary { 
+    background: var(--primary-color); 
+    color: #fff; 
+}
+
+.btn-success { 
+    background: var(--secondary-color); 
+    color: #fff; 
+}
+
+.w-100 { 
+    width: 100%; 
+}
+
+/* BREADCRUMB (ĐƯỜNG DẪN TRANG) */
+.breadcrumb { 
+    padding: 15px 0; 
+    background: var(--bg-light); 
+    font-size: 14px; 
+    margin-bottom: 30px; 
+}
+
+.breadcrumb span { 
+    margin: 0 10px; 
+    color: #999; 
+}
+
+/* FOOTER */
+footer { 
+    background: #222; 
+    color: #ccc; 
+    padding: 40px 0 20px; 
+    font-size: 14px; 
+    margin-top: 50px; 
+    text-align: center; 
+}
