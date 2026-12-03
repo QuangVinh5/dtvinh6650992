@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tất Cả Sản Phẩm - Green Tree</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div>📞 Hotline: 0909.123.456 | ✉️ Email: lienhe@greentree.com</div>
+            <div>Giao hàng miễn phí nội thành Hà Nội cho đơn từ 500k</div>
+        </div>
+    </div>
+
+    <!-- STICKY HEADER -->
+    <div class="sticky-header">
+        <header>
+            <div class="container header-main">
+                <a href="index.html" class="logo">Green Tree</a>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Tìm kiếm tên cây...">
+                    <button id="search-btn">Tìm kiếm</button>
+                </div>
+                <div class="header-actions">
+                    <a href="login.html">Đăng nhập / Đăng ký</a>
+                    <a href="cart.html" class="cart-icon">🛒 Giỏ hàng <span class="cart-count" id="cart-count">0</span></a>
+                </div>
+            </div>
+        </header>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li class="active"><a href="shop.html">Tất cả sản phẩm</a></li>
+                    <li><a href="shop.html?category=bonsai">Cây Bonsai</a></li>
+                    <li><a href="shop.html?category=thuy-sinh">Cây Thuỷ Sinh</a></li>
+                    <li><a href="shop.html?category=sen-da">Cây Sen Đá</a></li>
+                    <li><a href="shop.html?category=de-ban">Cây Để Bàn</a></li>
+                    <li><a href="shop.html?category=chau-cay">Chậu Cây</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <!-- BREADCRUMB -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Trang chủ</a> <span>/</span> 
+            <strong id="breadcrumb-category">Tất cả sản phẩm</strong>
+        </div>
+    </div>
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="container shop-layout">
+        <!-- SIDEBAR BỘ LỌC -->
+        <aside class="sidebar">
+            <!-- Bộ lọc danh mục -->
+            <div class="filter-group">
+                <div class="filter-title">DANH MỤC SẢN PHẨM</div>
+                <div class="filter-content">
+                    <label><input type="checkbox" class="category-filter" value="bonsai"> Cây Bonsai</label>
+                    <label><input type="checkbox" class="category-filter" value="thuy-sinh"> Cây Thủy Sinh</label>
+                    <label><input type="checkbox" class="category-filter" value="sen-da"> Cây Sen Đá</label>
+                    <label><input type="checkbox" class="category-filter" value="de-ban"> Cây Để Bàn</label>
+                    <label><input type="checkbox" class="category-filter" value="chau-cay"> Chậu Cây</label>
+                </div>
+            </div>
+            <!-- Bộ lọc khoảng giá (Bổ sung mới) -->
+            <div class="filter-group">
+                <div class="filter-title">KHOẢNG GIÁ</div>
+                <div class="filter-content">
+                    <label><input type="radio" name="price-range" class="price-filter" value="all" checked> Tất cả mức giá</label>
+                    <label><input type="radio" name="price-range" class="price-filter" value="under-200"> Dưới 200.000đ</label>
+                    <label><input type="radio" name="price-range" class="price-filter" value="200-500"> 200.000đ - 500.000đ</label>
+                    <label><input type="radio" name="price-range" class="price-filter" value="over-500"> Trên 500.000đ</label>
+                </div>
+            </div>
+        </aside>
+        <!-- DANH SÁCH SẢN PHẨM -->
+        <section class="shop-main">
+            <!-- Thanh công cụ sắp xếp -->
+            <div class="shop-toolbar">
+                <h2 id="category-title" style="font-size: 20px; color: var(--primary-color);">Tất cả sản phẩm</h2>
+                <div>
+                    Sắp xếp theo: 
+                    <select id="sort-select" style="padding: 6px 12px; outline: none; border: 1px solid var(--border-color); border-radius: 4px;">
+                        <option value="default">Mặc định</option>
+                        <option value="price-asc">Giá từ thấp đến cao</option>
+                        <option value="price-desc">Giá từ cao xuống thấp</option>
+                        <option value="name-asc">Tên A-Z</option>
+                    </select>
+                </div>
+            </div>
+            <!-- Lưới hiển thị sản phẩm -->
+            <div class="product-grid" id="product-grid">
+                <!-- 1. Cây Hoa Giấy Dáng Bonsai -->
+                <div class="product-card" data-category="bonsai" data-price="250000" data-name="Cây Hoa Giấy Dáng Bonsai">
+                    <a href="detail.html"><img src="images/bonsai/bong-giay-bonsai.jpg" alt="Hoa Giấy Dáng Bonsai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP01">Cây Hoa Giấy Dáng Bonsai</a></h3>
+                    <div class="price">250.000đ</div>
+                    <button class="btn-add-cart" data-id="SP01" data-name="Cây Hoa Giấy Dáng Bonsai" data-price="250000" data-img="images/bonsai/bong-giay-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 2. Cây Nhất Chi Mai -->
+                <div class="product-card" data-category="bonsai" data-price="850000" data-name="Cây Nhất Chi Mai">
+                    <a href="detail.html"><img src="images/bonsai/cay-nhat-chi-mai-1.jpg" alt="Nhất Chi Mai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP02">Cây Nhất Chi Mai</a></h3>
+                    <div class="price">850.000đ</div>
+                    <button class="btn-add-cart" data-id="SP02" data-name="Cây Nhất Chi Mai" data-price="850000" data-img="images/bonsai/cay-nhat-chi-mai-1.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 3. Cây Hạnh Phúc Bonsai -->
+                <div class="product-card" data-category="bonsai" data-price="320000" data-name="Cây Hạnh Phúc Bonsai">
+                    <a href="detail.html"><img src="images/bonsai/hanh-phuc-bonsai.jpg" alt="Hạnh Phúc Bonsai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP03">Cây Hạnh Phúc Bonsai</a></h3>
+                    <div class="price">320.000đ</div>
+                    <button class="btn-add-cart" data-id="SP03" data-name="Cây Hạnh Phúc Bonsai" data-price="320000" data-img="images/bonsai/hanh-phuc-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 4. Cây Kim Ngân Củ Bonsai -->
+                <div class="product-card" data-category="bonsai" data-price="8000000" data-name="Cây Kim Ngân Củ Bonsai">
+                    <a href="detail.html"><img src="images/bonsai/kim-ngan-cu-bonsai.jpg" alt="Kim Ngân Củ Bonsai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP04">Cây Kim Ngân Củ Bonsai</a></h3>
+                    <div class="price">8.000.000đ</div>
+                    <button class="btn-add-cart" data-id="SP04" data-name="Cây Kim Ngân Củ Bonsai" data-price="8000000" data-img="images/bonsai/kim-ngan-cu-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 5. Cây Ngũ Gia Bì Bonsai -->
+                <div class="product-card" data-category="bonsai" data-price="250000" data-name="Cây Ngũ Gia Bì Bonsai">
+                    <a href="detail.html"><img src="images/bonsai/ngu-gia-bi-bonsai.jpg" alt="Ngũ Gia Bì Bonsai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP05">Cây Ngũ Gia Bì Bonsai</a></h3>
+                    <div class="price">250.000đ</div>
+                    <button class="btn-add-cart" data-id="SP05" data-name="Cây Ngũ Gia Bì Bonsai" data-price="250000" data-img="images/bonsai/ngu-gia-bi-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 6. Cây Tung Bồng Lai Bonsai -->
+                <div class="product-card" data-category="bonsai" data-price="2000000" data-name="Cây Tung Bồng Lai Bonsai">
+                    <a href="detail.html"><img src="images/bonsai/tung-bong-lai-bonsai.jpg" alt="Tung Bồng Lai Bonsai"></a>
+                    <div class="category">Cây Bonsai</div>
+                    <h3><a href="detail.html?id=SP06">Cây Tung Bồng Lai Bonsai</a></h3>
+                    <div class="price">2.000.000đ</div>
+                    <button class="btn-add-cart" data-id="SP06" data-name="Cây Tung Bồng Lai Bonsai" data-price="2000000" data-img="images/bonsai/tung-bong-lai-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 7. Cây Trầu Bà Tỷ Phú -->
+                <div class="product-card" data-category="thuy-sinh" data-price="180000" data-name="Cây Trầu Bà Tỷ Phú">
+                    <a href="detail.html"><img src="images/thuysinh/cay-trau-ba-ty-phu-thuy-sinh.jpg" alt="Trầu Bà Tỷ Phú"></a>
+                    <div class="category">Cây Thủy Sinh</div>
+                    <h3><a href="detail.html?id=SP07">Cây Trầu Bà Tỷ Phú</a></h3>
+                    <div class="price">180.000đ</div>
+                    <button class="btn-add-cart" data-id="SP07" data-name="Cây Trầu Bà Tỷ Phú" data-price="180000" data-img="images/thuysinh/cay-trau-ba-ty-phu-thuy-sinh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 8. Cây Vạn Lộc Son -->
+                <div class="product-card" data-category="thuy-sinh" data-price="280000" data-name="Cây Vạn Lộc Son">
+                    <a href="detail.html"><img src="images/thuysinh/cay-van-loc-son-thuy-sinh-aglaonema-red-star.jpg" alt="Vạn Lộc Son"></a>
+                    <div class="category">Cây Thủy Sinh</div>
+                    <h3><a href="detail.html?id=SP08">Cây Vạn Lộc Son</a></h3>
+                    <div class="price">280.000đ</div>
+                    <button class="btn-add-cart" data-id="SP08" data-name="Cây Vạn Lộc Son" data-price="280000" data-img="images/thuysinh/cay-van-loc-son-thuy-sinh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 9. Cây Đuôi Công Tím -->
+                <div class="product-card" data-category="thuy-sinh" data-price="300000" data-name="Cây Đuôi Công Tím">
+                    <a href="detail.html"><img src="images/thuysinh/duoi-cong-tim-thuy-sinh.jpg" alt="Đuôi Công Tím"></a>
+                    <div class="category">Cây Thủy Sinh</div>
+                    <h3><a href="detail.html?id=SP09">Cây Đuôi Công Tím</a></h3>
+                    <div class="price">300.000đ</div>
+                    <button class="btn-add-cart" data-id="SP09" data-name="Cây Đuôi Công Tím" data-price="300000" data-img="images/thuysinh/duoi-cong-tim-thuy-sinh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 10. Cây Hồng Môn -->
+                <div class="product-card" data-category="thuy-sinh" data-price="150000" data-name="Cây Hồng Môn">
+                    <a href="detail.html"><img src="images/thuysinh/hong-mon-thuy-sinh.jpg" alt="Hồng Môn"></a>
+                    <div class="category">Cây Thủy Sinh</div>
+                    <h3><a href="detail.html?id=SP10">Cây Hồng Môn</a></h3>
+                    <div class="price">150.000đ</div>
+                    <button class="btn-add-cart" data-id="SP10" data-name="Cây Hồng Môn" data-price="150000" data-img="images/thuysinh/hong-mon-thuy-sinh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 11. Cây Thịnh Vượng -->
+                <div class="product-card" data-category="thuy-sinh" data-price="180000" data-name="Cây Thịnh Vượng">
+                    <a href="detail.html"><img src="images/thuysinh/thinh-vuong.jpg" alt="Thịnh Vượng"></a>
+                    <div class="category">Cây Thủy Sinh</div>
+                    <h3><a href="detail.html?id=SP11">Cây Thịnh Vượng</a></h3>
+                    <div class="price">180.000đ</div>
+                    <button class="btn-add-cart" data-id="SP11" data-name="Cây Thịnh Vượng" data-price="180000" data-img="images/thuysinh/thinh-vuong-thuy-sinh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 12. Cây Sen Đá Hồng Đen -->
+                <div class="product-card" data-category="sen-da" data-price="60000" data-name="Cây Sen Đá Hồng Đen">
+                    <a href="detail.html"><img src="images/senda/sen-da-hong-den.jpg" alt="Sen Đá Hồng Đen"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP12">Cây Sen Đá Hồng Đen</a></h3>
+                    <div class="price">60.000đ</div>
+                    <button class="btn-add-cart" data-id="SP12" data-name="Cây Sen Đá Hồng Đen" data-price="60000" data-img="images/senda/sen-da-hong-den.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 13. Cây Sen Đá Hồng Xanh -->
+                <div class="product-card" data-category="sen-da" data-price="65000" data-name="Cây Sen Đá Hồng Xanh">
+                    <a href="detail.html"><img src="images/senda/sen-da-hong-xanh.jpg" alt="Sen Đá Hồng Xanh"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP13">Cây Sen Đá Hồng Xanh</a></h3>
+                    <div class="price">65.000đ</div>
+                    <button class="btn-add-cart" data-id="SP13" data-name="Cây Sen Đá Hồng Xanh" data-price="65000" data-img="images/senda/sen-da-hong-xanh.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 14. Sen Đá Mix Chậu lu Đất Nung Nhỏ -->
+                <div class="product-card" data-category="sen-da" data-price="220000" data-name="Sen Đá Mix Chậu lu Đất Nung Nhỏ">
+                    <a href="detail.html"><img src="images/senda/sen-da-mix-chau-lu-dat-nung-nho.jpg" alt="Sen Đá Mix Chậu lu"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP14">Cây Sen Đá Mix Chậu lu Đất Nung Nhỏ</a></h3>
+                    <div class="price">220.000đ</div>
+                    <button class="btn-add-cart" data-id="SP14" data-name="Cây Sen Đá Mix Chậu lu Đất Nung Nhỏ" data-price="220000" data-img="images/senda/sen-da-mix-chau-lu-dat-nung-nho.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 15. Sen Đá Mix Chậu lu Đất Nung -->
+                <div class="product-card" data-category="sen-da" data-price="340000" data-name="Sen Đá Mix Chậu lu Đất Nung">
+                    <a href="detail.html"><img src="images/senda/sen-da-mix-chau-lu-dat-nung.jpg" alt="Sen Đá Mix Chậu lu Đất Nung"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP15">Cây Sen Đá Mix Chậu lu Đất Nung</a></h3>
+                    <div class="price">340.000đ</div>
+                    <button class="btn-add-cart" data-id="SP15" data-name="Cây Sen Đá Mix Chậu lu Đất Nung" data-price="340000" data-img="images/senda/sen-da-mix-chau-lu-dat-nung.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 16. Sen Đá Ruby  -->
+                <div class="product-card" data-category="sen-da" data-price="50000" data-name="Sen Đá Ruby">
+                    <a href="detail.html"><img src="images/senda/sen-da-rubi.jpg" alt="Sen Đá Ruby"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP16">Cây Sen Đá Ruby</a></h3>
+                    <div class="price">50.000đ</div>
+                    <button class="btn-add-cart" data-id="SP16" data-name="Cây Sen Đá Ruby" data-price="50000" data-img="images/senda/sen-da-ruby.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 17. Sen Đá Thái -->
+                <div class="product-card" data-category="sen-da" data-price="55000" data-name="Sen Đá Thái">
+                    <a href="detail.html"><img src="images/senda/sen-da-thai.jpg" alt="Sen Đá Thái"></a>
+                    <div class="category">Cây Senda</div>
+                    <h3><a href="detail.html?id=SP17">Cây Sen Đá Thái</a></h3>
+                    <div class="price">55.000đ</div>
+                    <button class="btn-add-cart" data-id="SP17" data-name="Cây Sen Đá Thái" data-price="55000" data-img="images/senda/sen-da-thai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 18. Cây Phú Quý -->
+                <div class="product-card" data-category="de-ban" data-price="350000" data-name="Cây Phú Quý">
+                    <a href="detail.html"><img src="images/deban/cay-phu-quy-chau-su-tho-cam.jpg" alt="Cây Phú Quý"></a>
+                    <div class="category">Cây Đế Bàn</div>
+                    <h3><a href="detail.html">Cây Phú Quý</a></h3>
+                    <div class="price">350.000đ</div>
+                    <button class="btn-add-cart" data-id="SP18" data-name="Cây Phú Quý" data-price="350000" data-img="images/deban/cay-phu-quy-chau-su-tho-cam.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 19. Cây Hạnh Phúc -->
+                <div class="product-card" data-category="de-ban" data-price="330000" data-name="Cây Hạnh Phúc">
+                    <a href="detail.html"><img src="images/deban/hanh-phuc.jpg" alt="Hạnh Phúc"></a>
+                    <div class="category">Cây Đế Bàn</div>
+                    <h3><a href="detail.html?id=SP19">Cây Hạnh Phúc</a></h3>
+                    <div class="price">330.000đ</div>
+                    <button class="btn-add-cart" data-id="SP19" data-name="Cây Hạnh Phúc" data-price="330000" data-img="images/deban/hanh-phuc.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 20. Cây Lưỡi Hổ Vương Miện -->
+                <div class="product-card" data-category="de-ban" data-price="120000" data-name="Cây Lưỡi Hổ Vương Miện">
+                    <a href="detail.html"><img src="images/deban/luoi-ho-nga-voi-mowgarden.jpg" alt="Lưỡi Hổ Vương Miện"></a>
+                    <div class="category">Cây Đế Bàn</div>
+                    <h3><a href="detail.html?id=SP20">Cây Lưỡi Hổ Vương Miện</a></h3>
+                    <div class="price">120.000đ</div>
+                    <button class="btn-add-cart" data-id="SP20" data-name="Cây Lưỡi Hổ Vương Miện" data-price="120000" data-img="images/deban/luoi-ho-nga-voi-mowgarden.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 21. Cây Trạng Nguyên -->
+                <div class="product-card" data-category="de-ban" data-price="320000" data-name="Cây Trạng Nguyên">
+                    <a href="detail.html"><img src="images/deban/trang-nguyen.png" alt="Trạng Nguyên"></a>
+                    <div class="category">Cây Đế Bàn</div>
+                    <h3><a href="detail.html?id=SP21">Cây Trạng Nguyên</a></h3>
+                    <div class="price">320.000đ</div>
+                    <button class="btn-add-cart" data-id="SP21" data-name="Cây Trạng Nguyên" data-price="320000" data-img="images/deban/trang-nguyen.png">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 22. Cây Cỏ Lan Chi -->
+                <div class="product-card" data-category="de-ban" data-price="140000" data-name="Cây Cỏ Lan Chi">
+                    <a href="detail.html"><img src="images/deban/co-lan-chi-de-ban-mowgaden-768x768.jpg" alt="Cỏ Lan Chi"></a>
+                    <div class="category">Cây Đế Bàn</div>
+                    <h3><a href="detail.html?id=SP22">Cây Cỏ Lan Chi</a></h3>
+                    <div class="price">140.000đ</div>
+                    <button class="btn-add-cart" data-id="SP22" data-name="Cây Cỏ Lan Chi" data-price="140000" data-img="images/deban/co-lan-chi-de-ban-mowgaden-768x768.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 23. Chậu Đá Mài -->
+                <div class="product-card" data-category="chau-cay" data-price="360000" data-name="Chậu Đá Mài">
+                    <a href="detail.html"><img src="images/chaucay/chau-da-mai.jpg" alt="Chậu Đá Mài"></a>
+                    <div class="category">Chậu Cây</div>
+                    <h3><a href="detail.html?id=SP23">Chậu Đá Mài</a></h3>
+                    <div class="price">360.000đ</div>
+                    <button class="btn-add-cart" data-id="SP23" data-name="Chậu Đá Mài" data-price="360000" data-img="images/chaucay/chau-da-mai.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 24. Chậu đất nung wax xám họa tiết hoa -->
+                <div class="product-card" data-category="chau-cay" data-price="180000" data-name="Chậu Đất Nung Wax Xám Họa Tiết Hoa">
+                    <a href="detail.html"><img src="images/chaucay/chau-dat-nung-son-wax.jpg" alt="Chậu Đất Nung Wax Xám Họa Tiết Hoa"></a>
+                    <div class="category">Chậu Cây</div>
+                    <h3><a href="detail.html?id=SP24">Chậu Đất Nung Wax Xám Họa Tiết Hoa</a></h3>
+                    <div class="price">180.000đ</div>
+                    <button class="btn-add-cart" data-id="SP24" data-name="Chậu Đất Nung Wax Xám Họa Tiết Hoa" data-price="180000" data-img="images/chaucay/chau-dat-nung-wax-xam-hoa-tiet-hoa.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 25. Chậu gốm sứ viền hoa cúc có dĩa màu trắng -->
+                <div class="product-card" data-category="chau-cay" data-price="60000" data-name="Chậu Gốm Sứ Viền Hoa Cúc Có Dĩa Màu Trắng">
+                    <a href="detail.html"><img src="images/chaucay/chau-gom-su-hoa-cuc.jpg" alt="Chậu Gốm Sứ Viền Hoa Cúc Có Dĩa Màu Trắng"></a>
+                    <div class="category">Chậu Cây</div>
+                    <h3><a href="detail.html?id=SP25">Chậu Gốm Sứ Viền Hoa Cúc Có Dĩa Màu Trắng</a></h3>
+                    <div class="price">60.000đ</div>
+                    <button class="btn-add-cart" data-id="SP25" data-name="Chậu Gốm Sứ Viền Hoa Cúc Có Dĩa Màu Trắng" data-price="60000" data-img="images/chaucay/chau-gom-su-hoa-cuc.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 26. Chậu gốm sứ họa tiết đan mây màu đen -->
+                <div class="product-card" data-category="chau-cay" data-price="160000" data-name="Chậu Gốm Sứ Họa Tiết Đan Mây Màu Đen">
+                    <a href="detail.html"><img src="images/chaucay/chau-gom-su-hoa-tiet-dan-may.jpg" alt="Chậu Gốm Sứ Họa Tiết Đan Mây Màu Đen"></a>
+                    <div class="category">Chậu Cây</div>
+                    <h3><a href="detail.html?id=SP26">Chậu Gốm Sứ Họa Tiết Đan Mây Màu Đen</a></h3>
+                    <div class="price">160.000đ</div>
+                    <button class="btn-add-cart" data-id="SP26" data-name="Chậu Gốm Sứ Họa Tiết Đan Mây Màu Đen" data-price="160000" data-img="images/chaucay/chau-gom-su-hoa-tiet-dan-may-mau-den.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+                <!-- 27. Chậu gốm sứ hình trụ họa tiết -->
+                <div class="product-card" data-category="chau-cay" data-price="170000" data-name="Chậu Gốm Sứ Hình Trụ Họa Tiết">
+                    <a href="detail.html"><img src="images/chaucay/chau-su-hinh-tru-hoa-tiet-geo.jpg" alt="Chậu Gốm Sứ Hình Trụ Họa Tiết"></a>
+                    <div class="category">Chậu Cây</div>
+                    <h3><a href="detail.html?id=SP27">Chậu Gốm Sứ Hình Trụ Họa Tiết</a></h3>
+                    <div class="price">170.000đ</div>
+                    <button class="btn-add-cart" data-id="SP27" data-name="Chậu Gốm Sứ Hình Trụ Họa Tiết" data-price="170000" data-img="images/chaucay/chau-su-hinh-tru-hoa-tiet-geo.jpg">THÊM VÀO GIỎ HÀNG</button>
+                </div>
+            </div>
+            <!-- PHÂN TRANG (Bổ sung mới) -->
+            <div class="pagination" style="display: flex; justify-content: center; gap: 8px; margin-top: 40px;">
+                <a href="#" class="active" style="padding: 8px 16px; border: 1px solid var(--primary-color); background: var(--primary-color); color: #fff; font-weight: bold; border-radius: 4px;">1</a>
+                <a href="#" style="padding: 8px 16px; border: 1px solid var(--border-color); color: var(--text-color); font-weight: bold; border-radius: 4px;">2</a>
+                <a href="#" style="padding: 8px 16px; border: 1px solid var(--border-color); color: var(--text-color); font-weight: bold; border-radius: 4px;">Tiếp &raquo;</a>
+            </div>
+        </section>
+    </main>
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GREEN TREE</h3>
+                    <p>Chuyên cung cấp các loại cây cảnh văn phòng, cây bonsai, cây thủy sinh, sen đá và chậu cây trang trí không gian sống.</p>
+                    <p style="margin-top: 10px;">
+                        📍 Địa chỉ: Số 120 Đường Láng, Đống Đa, Hà Nội<br>
+                        📞 Hotline: 0909.123.456<br>
+                        ✉️ Email: lienhe@greentree.com
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>DANH MỤC SẢN PHẨM</h3>
+                    <ul>
+                        <li><a href="shop.html">Tất cả sản phẩm</a></li>
+                        <li><a href="shop.html?category=bonsai">Cây Bonsai</a></li>
+                        <li><a href="shop.html?category=thuy-sinh">Cây Thuỷ Sinh</a></li>
+                        <li><a href="shop.html?category=sen-da">Cây Sen Đá</a></li>
+                        <li><a href="shop.html?category=de-ban">Cây Để Bàn</a></li>
+                        <li><a href="shop.html?category=chau-cay">Chậu Cây</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                    <ul>
+                        <li><a href="shop.html">Chính sách giao hàng (Freeship nội thành Hà Nội đơn từ 500k)</a></li>
+                        <li><a href="cart.html">Kiểm tra giỏ hàng</a></li>
+                        <li><a href="login.html">Tài khoản khách hàng</a></li>
+                        <li><a href="index.html">Hướng dẫn chăm sóc cây cảnh</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Green Tree. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- JS GIỎ HÀNG & LỌC TỰ ĐỘNG -->
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>
