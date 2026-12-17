@@ -2,21 +2,128 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài Tập Về Nhà</title>
+    <title>Green Tree</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Bài Tập Về Nhà</h1>
-    <a href="bai2-1.html"><button>Bài 2.1</button></a>
-    <a href="bai2-2.html"><button>Bài 2.2</button></a>
-    <a href="bai2-3.html"><button>Bài 2.3</button></a>
-    <a href="bai2-4.html"><button>Bài 2.4</button></a>
-    <a href="bai2-5.html"><button>Bài 2.5</button></a>
-    <a href="bai2-6.html"><button>Bài 2.6</button></a>
-    <a href="bai2-7.html"><button>Bài 2.7</button></a>
-    <a href="bai2-8.html"><button>Bài 2.8</button></a>
-    <a href="bai2-9.html"><button>Bài 2.9</button></a>
-    <a href="bai2-10.html"><button>Bài 2.10</button></a>
-    <a href="bai2-11.html"><button>Bài 2.11</button></a>
+    <div class="top-bar">
+        <div class="container">
+            <div>📞 Hotline: 0909.123.456 | ✉️ Email: lienhe@greentree.com</div>
+            <div>Giao hàng miễn phí nội thành Hà Nội cho đơn từ 500k</div>
+        </div>
+    </div>
+    <!-- BẢNG ĐIỀU KHIỂN NỔI (STICKY HEADER) -->
+    <div class="sticky-header">
+        <header>
+            <div class="container header-main">
+                <a href="index.html" class="logo">Green Tree</a>
+                <div class="search-bar">
+                    <input type="text" placeholder="Tìm kiếm tên cây...">
+                    <button>Tìm kiếm</button>
+                </div>
+                <div class="header-actions">
+                    <a href="login.html">Đăng nhập / Đăng ký</a>
+                    <a href="cart.html" class="cart-icon">
+                        🛒 Giỏ hàng <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <nav class="main-nav">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="shop.html">Tất cả sản phẩm</a></li>
+                    <li><a href="shop.html?category=bonsai">Cây Bonsai</a></li>
+                    <li><a href="shop.html?category=thuy-sinh">Cây Thuỷ Sinh</a></li>
+                    <li><a href="shop.html?category=sen-da">Cây Sen Đá</a></li>
+                    <li><a href="shop.html?category=de-ban">Cây Để Bàn</a></li>
+                    <li><a href="shop.html?category=chau-cay">Chậu Cây</a></li> 
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <section class="hero-banner">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Không gian xanh - Cuộc sống an lành</h1>
+                <p style="margin-bottom: 25px; font-size: 16px; color: #555;">Chuyên cung cấp các loại cây cảnh văn phòng, cây phong thuỷ mang lại tài lộc, may mắn.</p>
+                <a href="shop.html" class="btn">Xem thêm</a>
+            </div>
+        </div>
+    </section>
+    <main class="container">
+        <h2 class="section-title">Sản Phẩm Bán Chạy Nhất</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <a href="detail.html?id=SP14"><img src="images/senda/sen-da-mix-chau-lu-dat-nung-nho.jpg" alt="Cây Sen Đá"></a>
+                <div class="category">Cây Sen Đá</div>
+                <h3><a href="detail.html?id=SP14">Sen đá mix chậu đất nung nhỏ</a></h3>
+                <div class="price">220.000đ</div>
+                <button class="btn-add-cart" data-id="SP14" data-name="Cây Sen Đá" data-price="220000" data-img="images/senda/sen-da-mix-chau-lu-dat-nung-nho.jpg">THÊM VÀO GIỎ HÀNG</button>
+            </div>
+            <div class="product-card">
+                <a href="detail.html?id=SP06"><img src="images/bonsai/tung-bong-lai-bonsai.jpg" alt="Cây Bonsai"></a>
+                <div class="category">Cây Bonsai</div>
+                <h3><a href="detail.html?id=SP06">Cây tùng bồng lai bonsai</a></h3>
+                <div class="price">2.000.000đ</div>
+                <button class="btn-add-cart" data-id="SP06" data-name="Cây tùng bồng lai bonsai" data-price="2000000" data-img="images/bonsai/tung-bong-lai-bonsai.jpg">THÊM VÀO GIỎ HÀNG</button>
+            </div>
+            <div class="product-card">
+                <a href="detail.html?id=SP11"><img src="images/thuysinh/thinh-vuong.jpg" alt="Cây Thủy Sinh"></a>
+                <div class="category">Cây Thủy Sinh</div>
+                <h3><a href="detail.html?id=SP11">Cây thịnh vượng thủy sinh</a></h3>
+                <div class="price">180.000đ</div>
+                <button class="btn-add-cart" data-id="SP11" data-name="Cây thịnh vượng thủy sinh" data-price="180000" data-img="images/thuysinh/thinh-vuong.jpg">THÊM VÀO GIỎ HÀNG</button>
+            </div>
+            <div class="product-card">
+                <a href="detail.html?id=SP21"><img src="images/deban/trang-nguyen.png" alt="Cây Để Bàn"></a>
+                <div class="category">Cây Để Bàn</div>
+                <h3><a href="detail.html?id=SP21">Cây trạng nguyên</a></h3>
+                <div class="price">320.000đ</div>
+                <button class="btn-add-cart" data-id="SP21" data-name="Cây trạng nguyên" data-price="320000" data-img="images/deban/trang-nguyen.png">THÊM VÀO GIỎ HÀNG</button>
+            </div>
+        </div>
+    </main>
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>GREEN TREE</h3>
+                    <p>Chuyên cung cấp các loại cây cảnh văn phòng, cây bonsai, cây thủy sinh, sen đá và chậu cây trang trí không gian sống.</p>
+                    <p style="margin-top: 10px;">
+                        📍 Địa chỉ: Số 120 Đường Láng, Đống Đa, Hà Nội<br>
+                        📞 Hotline: 0909.123.456<br>
+                        ✉️ Email: lienhe@greentree.com
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h3>DANH MỤC SẢN PHẨM</h3>
+                    <ul>
+                        <li><a href="shop.html">Tất cả sản phẩm</a></li>
+                        <li><a href="shop.html?category=bonsai">Cây Bonsai</a></li>
+                        <li><a href="shop.html?category=thuy-sinh">Cây Thuỷ Sinh</a></li>
+                        <li><a href="shop.html?category=sen-da">Cây Sen Đá</a></li>
+                        <li><a href="shop.html?category=de-ban">Cây Để Bàn</a></li>
+                        <li><a href="shop.html?category=chau-cay">Chậu Cây</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>HỖ TRỢ KHÁCH HÀNG</h3>
+                    <ul>
+                        <li><a href="shop.html">Chính sách giao hàng (Freeship nội thành Hà Nội đơn từ 500k)</a></li>
+                        <li><a href="cart.html">Kiểm tra giỏ hàng</a></li>
+                        <li><a href="login.html">Tài khoản khách hàng</a></li>
+                        <li><a href="index.html">Hướng dẫn chăm sóc cây cảnh</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Green Tree. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/cart.js"></script>
 </body>
 </html>
